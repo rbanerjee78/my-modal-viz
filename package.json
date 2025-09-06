@@ -1,0 +1,12 @@
+{
+  "name": "my-modal-viz",
+  "version": "1.0.0",
+  "description": "Looker Studio Modal Popup Community Viz",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx http-server -p 8080"
+  },
+  "dependencies": {
+    "@google/dscc": "^1.0.3"
+  }
+}

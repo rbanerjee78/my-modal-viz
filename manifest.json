@@ -1,0 +1,14 @@
+{
+  "name": "Modal Popup Viz",
+  "description": "A Looker Studio Community Visualization that shows a modal popup.",
+  "resources": {
+    "js": ["index.js"],
+    "css": ["index.css"]
+  },
+  "icon": "https://cdn-icons-png.flaticon.com/512/32/32339.png",
+  "package": "com.yourname.modalpopup",
+  "developer": {
+    "name": "Your Name",
+    "url": "https://your-website.com"
+  }
+}
